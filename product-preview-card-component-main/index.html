@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> 
+  <link rel="stylesheet" href="./CSS/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  
+  <title>Frontend Mentor | Product preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <main id="display_grid">
+
+    <div id="fotograficion">
+
+      <!-- <img id="foto1" class="foto1" src="./images/image-product-mobile.jpg" alt="">
+      <img src="./images/image-product-desktop.jpg" alt="" class="foto2"> -->
+
+      <picture >
+        <source srcset="./images/image-product-desktop.jpg" class="foto1" media="(min-width: 1440px)">
+        <img class="foto1" src="./images/image-product-mobile.jpg" alt="" >
+      </picture>
+
+      
+
+    </div>
+
+    <div id="grid_resto">
+
+
+
+      <p id="perf" class="padding fraunces">PERFUME</p>
+      
+      <h1 class="padding frase fraunces mobile">Gabrielle Essence <br> Eau De Parfum</h1>
+      <h1 class="padding frase fraunces desk" >Gabrielle <br> Essence Eau <br> De Parfum</h1>
+
+      <p class="padding texto montserrat-500">A floral, solar and voluptuous <br> interpretation composed by Olivier <br> Polge, 
+      Perfumer-Creator for the House of <br> CHANEL.</p>
+      
+
+      <p class=" precio1 montserrat-700">$149.99</p>  
+      <p class="precio2 montserrat-500">$169.99</p>
+
+      <button class="margin backgreen montserrat-500"><img src="./images/" alt="">Add to Cart</button>
+
+    </div>
+
+  </main>
+
+
+  <script src="JS/activitat_ppccm.js"></script>
+
+</body>
+
+
+
+</html>
