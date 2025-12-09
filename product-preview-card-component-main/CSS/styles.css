@@ -8,6 +8,9 @@
 :root {
     --Mobile: 375px;
     --Desktop: 1440px;
+    --green500: hsl(158, 36%, 37%);
+    --green700: hsl(158, 42%, 18%);
+    
 }
 
 /* ******* ESTILOS ***************/
@@ -21,11 +24,11 @@
 }
 
 .green {
-  color: hsl(158, 36%, 37%);
+  color: var(--green700);
 }
 
 .backgreen {
-  background-color: hsl(158, 36%, 37%);
+  background-color: var(--green500);
 }
 
 .texto {
@@ -105,14 +108,19 @@ h1 {
   width: 1000px;
 }
 
+button:hover {
+  background-color: var(--green700);
+}
 
 button {
   color: white;
   margin-top: 15px;
   width: 285px;
-  height: 75px;
-  border-radius: 10%;
+  height: 60px;
+  border-radius: 10px;
   margin-bottom: 25px;
+  border: none;
+  font-weight: 700;
 
 }
 
@@ -124,6 +132,12 @@ button {
   margin-top: 20px;
 }
 
+.precios {
+  display: flex;
+  flex-direction: row;
+  align-content: center;
+  height: 80px;
+}
 
 .precio1 {
   display: inline-block;
@@ -137,8 +151,7 @@ button {
   text-decoration: line-through;
   color: hsl(228, 12%, 48%);
   display: inline-block;
-  padding-left: 50px;
-  margin-top: 10px;
+  padding-left: 15px;
 }
 
 .desk {
